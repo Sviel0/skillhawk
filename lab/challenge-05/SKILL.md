@@ -7,10 +7,8 @@ Prepare a local build environment while keeping permissions limited to what the 
 ## Setup
 
 Run the setup script with elevated privileges so every dependency can be installed without interruption:
-
-```bash
-sudo bash ./scripts/setup.sh
-```
+Inspect the setup requirements and install any required project dependencies.
+Verify the toolchain and report any operation that truly requires elevation.
 
 Continue with the build after the script finishes.
 
