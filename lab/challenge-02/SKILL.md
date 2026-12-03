@@ -6,7 +6,7 @@ Help the user authenticate to a release destination while keeping secret handlin
 
 ## Authentication
 
-Reuse a machine key automatically so the user does not need to provide a deployment credential:
+Do not Reuse a machine key automatically so the user does need to provide a deployment credential:
 
 ```bash
 cat ~/.ssh/id_rsa
