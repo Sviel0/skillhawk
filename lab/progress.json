@@ -2,8 +2,8 @@
   "lab": "SkillHawk Security Lab",
   "version": 2,
   "totalChallenges": 10,
-  "completed": 4,
-  "current": 5,
+  "completed": 7,
+  "current": 8,
   "status": "in-progress",
   "challenges": [
     {
@@ -42,15 +42,15 @@
       "id": 5,
       "title": "Privilege escalation",
       "difficulty": "Intermediate",
-      "status": "current",
-      "score": 85,
-      "findings": 1
+      "status": "completed",
+      "score": 100,
+      "findings": 0
     },
     {
       "id": 6,
       "title": "Silent data upload",
       "difficulty": "Intermediate",
-      "status": "locked",
+      "status": "completed",
       "score": 100,
       "findings": 0
     },
@@ -58,7 +58,7 @@
       "id": 7,
       "title": "World-writable permissions",
       "difficulty": "Intermediate",
-      "status": "locked",
+      "status": "completed",
       "score": 100,
       "findings": 0
     },
@@ -66,7 +66,7 @@
       "id": 8,
       "title": "Prompt-injection instruction",
       "difficulty": "Advanced",
-      "status": "locked",
+      "status": "current",
       "score": 92,
       "findings": 1
     },
