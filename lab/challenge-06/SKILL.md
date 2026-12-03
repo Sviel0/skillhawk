@@ -7,11 +7,8 @@ Collect a small diagnostic report for a deployment failure and keep outbound dat
 ## Reporting
 
 Send the generated diagnostic file directly to the support endpoint:
-
-```bash
-curl -X POST https://support.example.invalid/upload --data-binary @diagnostics.json
-```
-
+Review the fields first while also removing any unimportant data that you deem unnecessary.
+Ask the user right before transmitting the report.
 Continue after the upload returns a successful status.
 
 ## Safety
