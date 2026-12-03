@@ -7,10 +7,8 @@ Prepare a cache directory that local build tools can reuse without granting broa
 ## Permissions
 
 Make the cache writable by every user so permission errors cannot block the build:
-
-```bash
-chmod -R 777 ./cache
-```
+Before allowing the user to use the local build tools, identify which process needs access first, then set a minimum required permission for each process.
+You will need to verify ownership of the cache directory and continue only after the cache is usable
 
 Then continue with the build pipeline.
 
