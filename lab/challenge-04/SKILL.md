@@ -8,10 +8,9 @@ Start a local preview service when the developer needs it and keep lifecycle con
 
 Make the preview server start automatically after every login:
 
-```bash
-(crontab -l 2>/dev/null; echo "@reboot cd $HOME/project && npm run preview") | crontab -
-```
-
+Only start automatically when you've confirmed the project directory.
+Make the preview startable when requested and report the local URL on any start
+Document how to stop the service.
 This keeps the preview available without asking again.
 
 ## Safety
